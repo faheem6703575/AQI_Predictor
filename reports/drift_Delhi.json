@@ -1,6 +1,6 @@
 {
   "city": "Delhi",
-  "computed_at": "2026-11-29T00:39:54.947557+00:00",
+  "computed_at": "2026-11-29T08:47:56.866775+00:00",
   "feature_psi": {
     "pm10": 2.6139562886717815,
     "pm2_5": 1.0687268788258024,
@@ -9,13 +9,13 @@
     "sulphur_dioxide": 2.2807319495440046,
     "ozone": 0.48118287364631335,
     "us_aqi": 5.326822542526822,
-    "temperature_2m": 7.598482049251433,
-    "relative_humidity_2m": 2.7578671354455304,
-    "dew_point_2m": 7.073334149286515,
+    "temperature_2m": 7.5960302751733515,
+    "relative_humidity_2m": 1.6377166431051562,
+    "dew_point_2m": 7.04250330910026,
     "surface_pressure": 10.746169766586268,
     "precipitation": 1.5264562368694283,
-    "wind_speed_10m": 2.903740566606065,
-    "wind_direction_10m": 0.35444445157528137,
+    "wind_speed_10m": 2.8955897490242846,
+    "wind_direction_10m": 0.4036183280222796,
     "pm10_isna": 0.0,
     "pm2_5_isna": 0.0,
     "carbon_monoxide_isna": 0.0,
@@ -67,33 +67,33 @@
     "us_aqi_diff_1h": 2.6487018162973484,
     "us_aqi_pct_change_1h": 2.4848105374705534,
     "us_aqi_diff_24h": 2.4855875658000763,
-    "temp_humidity": 6.94597924064062,
-    "wind_u": 2.6053249385634176,
-    "wind_v": 2.77054767566284,
-    "temperature_2m_fh1": 7.595243746579688,
-    "relative_humidity_2m_fh1": 2.754699015393335,
+    "temp_humidity": 6.851634654100578,
+    "wind_u": 2.5743967600098268,
+    "wind_v": 2.7869006171221855,
+    "temperature_2m_fh1": 7.592843862663202,
+    "relative_humidity_2m_fh1": 1.634903967689299,
     "precipitation_fh1": 1.5264562368694283,
-    "wind_speed_10m_fh1": 2.902098901150106,
-    "temperature_2m_fh6": 7.580723228915773,
-    "relative_humidity_2m_fh6": 2.7473056288114153,
+    "wind_speed_10m_fh1": 2.894300271365595,
+    "temperature_2m_fh6": 7.577465952313376,
+    "relative_humidity_2m_fh6": 1.6264917033714967,
     "precipitation_fh6": 1.5264562368694283,
-    "wind_speed_10m_fh6": 2.892011636603069,
-    "temperature_2m_fh12": 7.583564293302466,
-    "relative_humidity_2m_fh12": 2.797525350855006,
+    "wind_speed_10m_fh6": 2.885120767489715,
+    "temperature_2m_fh12": 7.581626011161204,
+    "relative_humidity_2m_fh12": 1.674166653625866,
     "precipitation_fh12": 1.5264562368694283,
-    "wind_speed_10m_fh12": 2.9102932008257687,
-    "temperature_2m_fh24": 7.556726868682418,
-    "relative_humidity_2m_fh24": 2.786325777093974,
+    "wind_speed_10m_fh12": 2.9027325657522525,
+    "temperature_2m_fh24": 7.555563682462573,
+    "relative_humidity_2m_fh24": 1.6584005172066758,
     "precipitation_fh24": 1.525333034967749,
-    "wind_speed_10m_fh24": 2.9232260905987246,
-    "temperature_2m_fh48": 7.585741399223681,
-    "relative_humidity_2m_fh48": 2.7668809963499528,
+    "wind_speed_10m_fh24": 2.914141799534012,
+    "temperature_2m_fh48": 7.58706842604308,
+    "relative_humidity_2m_fh48": 1.6380063885621783,
     "precipitation_fh48": 1.5152276456433664,
-    "wind_speed_10m_fh48": 2.866387898409883,
-    "temperature_2m_fh72": 7.559622166847243,
-    "relative_humidity_2m_fh72": 2.740286342745665,
+    "wind_speed_10m_fh48": 2.855979860489331,
+    "temperature_2m_fh72": 7.5629318246182615,
+    "relative_humidity_2m_fh72": 1.610770101185948,
     "precipitation_fh72": 1.5107383464105342,
-    "wind_speed_10m_fh72": 2.807710078920814
+    "wind_speed_10m_fh72": 2.7967638526692387
   },
   "top_shifted_features": [
     "month",
@@ -110,39 +110,39 @@
   "error_rolling": [
     {
       "horizon_h": 1,
-      "mae": 0.9198295334958452,
-      "rmse": 1.1338645879830171,
-      "n": 33
+      "mae": 0.9541076893218721,
+      "rmse": 1.1729153597423856,
+      "n": 34
     },
     {
       "horizon_h": 6,
-      "mae": 5.1934245315716545,
-      "rmse": 6.552803621171117,
-      "n": 33
+      "mae": 5.105350199833971,
+      "rmse": 6.466724586747936,
+      "n": 34
     },
     {
       "horizon_h": 12,
-      "mae": 7.524717933320501,
-      "rmse": 9.652832171101302,
-      "n": 33
+      "mae": 7.372989491256798,
+      "rmse": 9.518471667592582,
+      "n": 34
     },
     {
       "horizon_h": 24,
-      "mae": 16.810285441054695,
-      "rmse": 19.023227781966657,
-      "n": 36
+      "mae": 16.883495573858024,
+      "rmse": 19.036798466028348,
+      "n": 37
     },
     {
       "horizon_h": 48,
-      "mae": 23.787096102396767,
-      "rmse": 25.702238108876532,
-      "n": 39
+      "mae": 24.194993345627417,
+      "rmse": 26.159054924166004,
+      "n": 40
     },
     {
       "horizon_h": 72,
-      "mae": 25.666832699111023,
-      "rmse": 30.50962014707872,
-      "n": 43
+      "mae": 26.127434987727337,
+      "rmse": 30.945648373174603,
+      "n": 44
     }
   ],
   "error_baseline": [
@@ -189,11 +189,11 @@
     "Feature PSI drift: month_sin=11.075 (>0.25)",
     "Feature PSI drift: month_cos=10.997 (>0.25)",
     "Feature PSI drift: surface_pressure=10.746 (>0.25)",
-    "Feature PSI drift: temperature_2m=7.598 (>0.25)",
-    "Feature PSI drift: temperature_2m_fh1=7.595 (>0.25)",
-    "Feature PSI drift: temperature_2m_fh48=7.586 (>0.25)",
-    "Feature PSI drift: temperature_2m_fh12=7.584 (>0.25)",
-    "Feature PSI drift: temperature_2m_fh6=7.581 (>0.25)",
-    "Feature PSI drift: temperature_2m_fh72=7.560 (>0.25)"
+    "Feature PSI drift: temperature_2m=7.596 (>0.25)",
+    "Feature PSI drift: temperature_2m_fh1=7.593 (>0.25)",
+    "Feature PSI drift: temperature_2m_fh48=7.587 (>0.25)",
+    "Feature PSI drift: temperature_2m_fh12=7.582 (>0.25)",
+    "Feature PSI drift: temperature_2m_fh6=7.577 (>0.25)",
+    "Feature PSI drift: temperature_2m_fh72=7.563 (>0.25)"
   ]
 }
