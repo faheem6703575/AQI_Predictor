@@ -1,6 +1,6 @@
 {
   "city": "Karachi",
-  "computed_at": "2026-11-30T00:09:22.450857+00:00",
+  "computed_at": "2026-11-30T08:15:58.101720+00:00",
   "feature_psi": {
     "pm10": 1.7292510961108556,
     "pm2_5": 0.8786456727895173,
@@ -110,39 +110,39 @@
   "error_rolling": [
     {
       "horizon_h": 1,
-      "mae": 0.7581115924501485,
-      "rmse": 0.8600637511301649,
-      "n": 32
+      "mae": 0.7660727507795424,
+      "rmse": 0.8653743717481167,
+      "n": 33
     },
     {
       "horizon_h": 6,
-      "mae": 4.0230444839637105,
-      "rmse": 5.555356407534324,
-      "n": 32
+      "mae": 3.9302319520501188,
+      "rmse": 5.473089974045573,
+      "n": 33
     },
     {
       "horizon_h": 12,
-      "mae": 2.6095999253787223,
-      "rmse": 3.807994081050407,
-      "n": 32
+      "mae": 2.560072465605361,
+      "rmse": 3.7536939718729703,
+      "n": 33
     },
     {
       "horizon_h": 24,
-      "mae": 8.113637437030084,
-      "rmse": 10.286014454938611,
-      "n": 36
+      "mae": 8.130761726185336,
+      "rmse": 10.247464421035557,
+      "n": 37
     },
     {
       "horizon_h": 48,
-      "mae": 10.930322894661376,
-      "rmse": 13.513754695603467,
-      "n": 39
+      "mae": 11.118105927815128,
+      "rmse": 13.658637664964829,
+      "n": 40
     },
     {
       "horizon_h": 72,
-      "mae": 16.033834815269632,
-      "rmse": 19.102110782692588,
-      "n": 42
+      "mae": 16.414989360230773,
+      "rmse": 19.515461251727547,
+      "n": 43
     }
   ],
   "error_baseline": [
@@ -195,8 +195,8 @@
     "Feature PSI drift: us_aqi_rmean_24h=5.078 (>0.25)",
     "Feature PSI drift: us_aqi_lag_72h=4.944 (>0.25)",
     "Feature PSI drift: us_aqi_rmean_6h=4.929 (>0.25)",
-    "Error drift at h=6.0: recent MAE 4.0 vs baseline 2.0",
-    "Error drift at h=48.0: recent MAE 10.9 vs baseline 7.1",
-    "Error drift at h=72.0: recent MAE 16.0 vs baseline 8.5"
+    "Error drift at h=6.0: recent MAE 3.9 vs baseline 2.0",
+    "Error drift at h=48.0: recent MAE 11.1 vs baseline 7.1",
+    "Error drift at h=72.0: recent MAE 16.4 vs baseline 8.5"
   ]
 }
