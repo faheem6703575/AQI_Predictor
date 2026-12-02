@@ -1,81 +1,81 @@
 {
-  "issued_at": "2026-12-01T10:53:57.663128+00:00",
+  "issued_at": "2026-12-02T09:03:03.536159+00:00",
   "count": 6,
   "alerts": [
     {
-      "issued_at": "2026-12-01T10:53:57.662275+00:00",
+      "issued_at": "2026-12-02T09:03:03.535073+00:00",
       "city": "Delhi",
       "level": "very_unhealthy",
-      "aqi": 233.17923891325688,
-      "timestamp": "2026-12-01T00:00:00+00:00",
+      "aqi": 249.96896543469842,
+      "timestamp": "2026-12-02T00:00:00+00:00",
       "category": "Very Unhealthy",
       "color": "#8F3F97",
-      "message": "AQI in Delhi predicted to reach 233 (Very Unhealthy) at 2026-12-01 00:00Z.",
+      "message": "AQI in Delhi predicted to reach 250 (Very Unhealthy) at 2026-12-02 00:00Z.",
       "extra": {
         "horizon_h": 1
       }
     },
     {
-      "issued_at": "2026-12-01T10:53:57.662275+00:00",
+      "issued_at": "2026-12-02T09:03:03.535073+00:00",
       "city": "Delhi",
       "level": "very_unhealthy",
-      "aqi": 226.9142193922704,
-      "timestamp": "2026-12-01T05:00:00+00:00",
+      "aqi": 238.36923149202556,
+      "timestamp": "2026-12-02T05:00:00+00:00",
       "category": "Very Unhealthy",
       "color": "#8F3F97",
-      "message": "AQI in Delhi predicted to reach 227 (Very Unhealthy) at 2026-12-01 05:00Z.",
+      "message": "AQI in Delhi predicted to reach 238 (Very Unhealthy) at 2026-12-02 05:00Z.",
       "extra": {
         "horizon_h": 6
       }
     },
     {
-      "issued_at": "2026-12-01T10:53:57.662275+00:00",
+      "issued_at": "2026-12-02T09:03:03.535073+00:00",
       "city": "Delhi",
       "level": "very_unhealthy",
-      "aqi": 216.84306287405232,
-      "timestamp": "2026-12-01T11:00:00+00:00",
+      "aqi": 224.07565029287272,
+      "timestamp": "2026-12-02T11:00:00+00:00",
       "category": "Very Unhealthy",
       "color": "#8F3F97",
-      "message": "AQI in Delhi predicted to reach 217 (Very Unhealthy) at 2026-12-01 11:00Z.",
+      "message": "AQI in Delhi predicted to reach 224 (Very Unhealthy) at 2026-12-02 11:00Z.",
       "extra": {
         "horizon_h": 12
       }
     },
     {
-      "issued_at": "2026-12-01T10:53:57.662275+00:00",
+      "issued_at": "2026-12-02T09:03:03.535073+00:00",
       "city": "Delhi",
-      "level": "unhealthy",
-      "aqi": 194.6118962237421,
-      "timestamp": "2026-12-01T23:00:00+00:00",
-      "category": "Unhealthy",
-      "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 195 (Unhealthy) at 2026-12-01 23:00Z.",
+      "level": "very_unhealthy",
+      "aqi": 214.67728553643425,
+      "timestamp": "2026-12-02T23:00:00+00:00",
+      "category": "Very Unhealthy",
+      "color": "#8F3F97",
+      "message": "AQI in Delhi predicted to reach 215 (Very Unhealthy) at 2026-12-02 23:00Z.",
       "extra": {
         "horizon_h": 24
       }
     },
     {
-      "issued_at": "2026-12-01T10:53:57.662275+00:00",
+      "issued_at": "2026-12-02T09:03:03.535073+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 187.21853201882607,
-      "timestamp": "2026-12-02T23:00:00+00:00",
+      "aqi": 188.84554428838493,
+      "timestamp": "2026-12-03T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 187 (Unhealthy) at 2026-12-02 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 189 (Unhealthy) at 2026-12-03 23:00Z.",
       "extra": {
         "horizon_h": 48
       }
     },
     {
-      "issued_at": "2026-12-01T10:53:57.662275+00:00",
+      "issued_at": "2026-12-02T09:03:03.535073+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 178.87139986474503,
-      "timestamp": "2026-12-03T23:00:00+00:00",
+      "aqi": 186.48471122533326,
+      "timestamp": "2026-12-04T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 179 (Unhealthy) at 2026-12-03 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 186 (Unhealthy) at 2026-12-04 23:00Z.",
       "extra": {
         "horizon_h": 72
       }
