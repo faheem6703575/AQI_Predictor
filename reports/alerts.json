@@ -1,81 +1,81 @@
 {
-  "issued_at": "2026-12-04T17:11:20.705717+00:00",
+  "issued_at": "2026-12-05T00:04:07.061529+00:00",
   "count": 6,
   "alerts": [
     {
-      "issued_at": "2026-12-04T17:11:20.704917+00:00",
+      "issued_at": "2026-12-05T00:04:07.060954+00:00",
       "city": "Delhi",
       "level": "very_unhealthy",
-      "aqi": 219.9031736643799,
-      "timestamp": "2026-12-04T00:00:00+00:00",
+      "aqi": 201.9880654076645,
+      "timestamp": "2026-12-05T00:00:00+00:00",
       "category": "Very Unhealthy",
       "color": "#8F3F97",
-      "message": "AQI in Delhi predicted to reach 220 (Very Unhealthy) at 2026-12-04 00:00Z.",
+      "message": "AQI in Delhi predicted to reach 202 (Very Unhealthy) at 2026-12-05 00:00Z.",
       "extra": {
         "horizon_h": 1
       }
     },
     {
-      "issued_at": "2026-12-04T17:11:20.704917+00:00",
+      "issued_at": "2026-12-05T00:04:07.060954+00:00",
       "city": "Delhi",
-      "level": "very_unhealthy",
-      "aqi": 209.4727832826567,
-      "timestamp": "2026-12-04T05:00:00+00:00",
-      "category": "Very Unhealthy",
-      "color": "#8F3F97",
-      "message": "AQI in Delhi predicted to reach 209 (Very Unhealthy) at 2026-12-04 05:00Z.",
+      "level": "unhealthy",
+      "aqi": 198.56755711286894,
+      "timestamp": "2026-12-05T05:00:00+00:00",
+      "category": "Unhealthy",
+      "color": "#FF0000",
+      "message": "AQI in Delhi predicted to reach 199 (Unhealthy) at 2026-12-05 05:00Z.",
       "extra": {
         "horizon_h": 6
       }
     },
     {
-      "issued_at": "2026-12-04T17:11:20.704917+00:00",
+      "issued_at": "2026-12-05T00:04:07.060954+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 196.96536833637307,
-      "timestamp": "2026-12-04T11:00:00+00:00",
+      "aqi": 195.30597365900033,
+      "timestamp": "2026-12-05T11:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 197 (Unhealthy) at 2026-12-04 11:00Z.",
+      "message": "AQI in Delhi predicted to reach 195 (Unhealthy) at 2026-12-05 11:00Z.",
       "extra": {
         "horizon_h": 12
       }
     },
     {
-      "issued_at": "2026-12-04T17:11:20.704917+00:00",
+      "issued_at": "2026-12-05T00:04:07.060954+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 193.11803758827645,
-      "timestamp": "2026-12-04T23:00:00+00:00",
+      "aqi": 199.37950584896282,
+      "timestamp": "2026-12-05T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 193 (Unhealthy) at 2026-12-04 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 199 (Unhealthy) at 2026-12-05 23:00Z.",
       "extra": {
         "horizon_h": 24
       }
     },
     {
-      "issued_at": "2026-12-04T17:11:20.704917+00:00",
+      "issued_at": "2026-12-05T00:04:07.060954+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 188.68369781660186,
-      "timestamp": "2026-12-05T23:00:00+00:00",
+      "aqi": 194.7407181318243,
+      "timestamp": "2026-12-06T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 189 (Unhealthy) at 2026-12-05 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 195 (Unhealthy) at 2026-12-06 23:00Z.",
       "extra": {
         "horizon_h": 48
       }
     },
     {
-      "issued_at": "2026-12-04T17:11:20.704917+00:00",
+      "issued_at": "2026-12-05T00:04:07.060954+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 194.5005197485635,
-      "timestamp": "2026-12-06T23:00:00+00:00",
+      "aqi": 169.61835836719612,
+      "timestamp": "2026-12-07T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 195 (Unhealthy) at 2026-12-06 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 170 (Unhealthy) at 2026-12-07 23:00Z.",
       "extra": {
         "horizon_h": 72
       }
