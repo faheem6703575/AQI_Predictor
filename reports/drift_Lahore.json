@@ -1,6 +1,6 @@
 {
   "city": "Lahore",
-  "computed_at": "2026-12-20T02:09:12.804637+00:00",
+  "computed_at": "2026-12-20T08:15:17.018600+00:00",
   "feature_psi": {
     "pm10": 0.11442436724415894,
     "pm2_5": 0.3829624441636472,
@@ -110,39 +110,39 @@
   "error_rolling": [
     {
       "horizon_h": 1,
-      "mae": 2.1039994649476648,
-      "rmse": 2.7637974724898937,
-      "n": 27
+      "mae": 2.0327693836342107,
+      "rmse": 2.7140742136322675,
+      "n": 28
     },
     {
       "horizon_h": 6,
-      "mae": 9.300760569287426,
-      "rmse": 11.38998667930765,
-      "n": 27
+      "mae": 9.114043602546872,
+      "rmse": 11.211195415690133,
+      "n": 28
     },
     {
       "horizon_h": 12,
-      "mae": 11.182533032666973,
-      "rmse": 13.317403467364363,
-      "n": 27
+      "mae": 11.162285131540227,
+      "rmse": 13.23041428101947,
+      "n": 28
     },
     {
       "horizon_h": 24,
-      "mae": 16.986167107628958,
-      "rmse": 18.894939969528693,
-      "n": 29
+      "mae": 16.789249976998693,
+      "rmse": 18.687143970821804,
+      "n": 30
     },
     {
       "horizon_h": 48,
-      "mae": 13.474650244157058,
-      "rmse": 18.847102147057512,
-      "n": 31
+      "mae": 13.27315734065868,
+      "rmse": 18.591822836794513,
+      "n": 32
     },
     {
       "horizon_h": 72,
-      "mae": 17.089645009179783,
-      "rmse": 22.109885677887007,
-      "n": 34
+      "mae": 16.636160090655995,
+      "rmse": 21.792713229511218,
+      "n": 35
     }
   ],
   "error_baseline": [
@@ -195,7 +195,7 @@
     "Feature PSI drift: temperature_2m=9.140 (>0.25)",
     "Feature PSI drift: temperature_2m_fh1=9.137 (>0.25)",
     "Feature PSI drift: temperature_2m_fh6=9.125 (>0.25)",
-    "Error drift at h=1.0: recent MAE 2.1 vs baseline 1.3",
-    "Error drift at h=6.0: recent MAE 9.3 vs baseline 5.7"
+    "Error drift at h=1.0: recent MAE 2.0 vs baseline 1.3",
+    "Error drift at h=6.0: recent MAE 9.1 vs baseline 5.7"
   ]
 }
