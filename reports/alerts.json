@@ -1,12 +1,12 @@
 {
-  "issued_at": "2026-12-22T11:45:07.878876+00:00",
+  "issued_at": "2026-12-22T19:35:49.643686+00:00",
   "count": 6,
   "alerts": [
     {
-      "issued_at": "2026-12-22T11:45:07.878051+00:00",
+      "issued_at": "2026-12-22T19:35:49.642918+00:00",
       "city": "Delhi",
       "level": "very_unhealthy",
-      "aqi": 264.8468682558682,
+      "aqi": 264.8438829961352,
       "timestamp": "2026-12-22T00:00:00+00:00",
       "category": "Very Unhealthy",
       "color": "#8F3F97",
@@ -16,10 +16,10 @@
       }
     },
     {
-      "issued_at": "2026-12-22T11:45:07.878051+00:00",
+      "issued_at": "2026-12-22T19:35:49.642918+00:00",
       "city": "Delhi",
       "level": "very_unhealthy",
-      "aqi": 265.15488408082604,
+      "aqi": 265.11647276662416,
       "timestamp": "2026-12-22T05:00:00+00:00",
       "category": "Very Unhealthy",
       "color": "#8F3F97",
@@ -29,10 +29,10 @@
       }
     },
     {
-      "issued_at": "2026-12-22T11:45:07.878051+00:00",
+      "issued_at": "2026-12-22T19:35:49.642918+00:00",
       "city": "Delhi",
       "level": "very_unhealthy",
-      "aqi": 260.46109221125005,
+      "aqi": 260.2978810112192,
       "timestamp": "2026-12-22T11:00:00+00:00",
       "category": "Very Unhealthy",
       "color": "#8F3F97",
@@ -42,10 +42,10 @@
       }
     },
     {
-      "issued_at": "2026-12-22T11:45:07.878051+00:00",
+      "issued_at": "2026-12-22T19:35:49.642918+00:00",
       "city": "Delhi",
       "level": "very_unhealthy",
-      "aqi": 252.61156717289563,
+      "aqi": 253.17906589184298,
       "timestamp": "2026-12-22T23:00:00+00:00",
       "category": "Very Unhealthy",
       "color": "#8F3F97",
@@ -55,27 +55,27 @@
       }
     },
     {
-      "issued_at": "2026-12-22T11:45:07.878051+00:00",
+      "issued_at": "2026-12-22T19:35:49.642918+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 193.3343800941152,
+      "aqi": 191.10321954414874,
       "timestamp": "2026-12-23T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 193 (Unhealthy) at 2026-12-23 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 191 (Unhealthy) at 2026-12-23 23:00Z.",
       "extra": {
         "horizon_h": 48
       }
     },
     {
-      "issued_at": "2026-12-22T11:45:07.878051+00:00",
+      "issued_at": "2026-12-22T19:35:49.642918+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 199.6925386165461,
+      "aqi": 197.58722444075826,
       "timestamp": "2026-12-24T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 200 (Unhealthy) at 2026-12-24 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 198 (Unhealthy) at 2026-12-24 23:00Z.",
       "extra": {
         "horizon_h": 72
       }
