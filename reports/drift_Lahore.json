@@ -1,6 +1,6 @@
 {
   "city": "Lahore",
-  "computed_at": "2026-12-27T00:42:29.832970+00:00",
+  "computed_at": "2026-12-27T07:10:50.117578+00:00",
   "feature_psi": {
     "pm10": 1.6211747622063062,
     "pm2_5": 2.163319403653352,
@@ -110,39 +110,39 @@
   "error_rolling": [
     {
       "horizon_h": 1,
-      "mae": 2.793680824149183,
-      "rmse": 4.032237034322551,
-      "n": 44
-    },
-    {
-      "horizon_h": 6,
-      "mae": 16.011208983125503,
-      "rmse": 20.596670189369654,
-      "n": 44
-    },
-    {
-      "horizon_h": 12,
-      "mae": 20.247547556905428,
-      "rmse": 27.80039069247585,
-      "n": 44
-    },
-    {
-      "horizon_h": 24,
-      "mae": 41.10320229131801,
-      "rmse": 52.89086461565479,
+      "mae": 2.7895203401722553,
+      "rmse": 4.006069813549828,
       "n": 45
     },
     {
-      "horizon_h": 48,
-      "mae": 49.78871835001887,
-      "rmse": 81.39273293564165,
+      "horizon_h": 6,
+      "mae": 16.362849495016185,
+      "rmse": 20.912130169803167,
+      "n": 45
+    },
+    {
+      "horizon_h": 12,
+      "mae": 20.782231699222702,
+      "rmse": 28.27214736772446,
+      "n": 45
+    },
+    {
+      "horizon_h": 24,
+      "mae": 41.91443576548981,
+      "rmse": 53.57535276722323,
       "n": 46
     },
     {
+      "horizon_h": 48,
+      "mae": 48.9268777003981,
+      "rmse": 80.53357965148757,
+      "n": 47
+    },
+    {
       "horizon_h": 72,
-      "mae": 45.17133446385157,
-      "rmse": 74.65100275959445,
-      "n": 48
+      "mae": 44.86270513687511,
+      "rmse": 74.00992465481318,
+      "n": 49
     }
   ],
   "error_baseline": [
@@ -173,7 +173,7 @@
     {
       "horizon_h": 48,
       "mae": 20.664249501677627,
-      "rmse": 25.6309415152772,
+      "rmse": 25.630941515277204,
       "n": 896
     },
     {
@@ -196,9 +196,9 @@
     "Feature PSI drift: temperature_2m_fh24=9.023 (>0.25)",
     "Feature PSI drift: temperature_2m_fh72=9.020 (>0.25)",
     "Error drift at h=1.0: recent MAE 2.8 vs baseline 1.3",
-    "Error drift at h=6.0: recent MAE 16.0 vs baseline 5.8",
-    "Error drift at h=24.0: recent MAE 41.1 vs baseline 15.4",
-    "Error drift at h=48.0: recent MAE 49.8 vs baseline 20.7",
-    "Error drift at h=72.0: recent MAE 45.2 vs baseline 23.8"
+    "Error drift at h=6.0: recent MAE 16.4 vs baseline 5.8",
+    "Error drift at h=24.0: recent MAE 41.9 vs baseline 15.4",
+    "Error drift at h=48.0: recent MAE 48.9 vs baseline 20.7",
+    "Error drift at h=72.0: recent MAE 44.9 vs baseline 23.8"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "city": "Delhi",
-  "computed_at": "2026-12-27T00:42:30.178589+00:00",
+  "computed_at": "2026-12-27T07:10:50.759225+00:00",
   "feature_psi": {
     "pm10": 1.3773166414489062,
     "pm2_5": 0.7119759571143103,
@@ -110,39 +110,39 @@
   "error_rolling": [
     {
       "horizon_h": 1,
-      "mae": 7.355969410745081,
-      "rmse": 14.742469899882963,
-      "n": 44
-    },
-    {
-      "horizon_h": 6,
-      "mae": 11.763371655520702,
-      "rmse": 23.656252407326615,
-      "n": 44
-    },
-    {
-      "horizon_h": 12,
-      "mae": 28.55354882800846,
-      "rmse": 55.76443737842441,
-      "n": 44
-    },
-    {
-      "horizon_h": 24,
-      "mae": 46.9905714230059,
-      "rmse": 79.93478579698089,
+      "mae": 7.316651261066425,
+      "rmse": 14.601513706208996,
       "n": 45
     },
     {
-      "horizon_h": 48,
-      "mae": 58.45166270481541,
-      "rmse": 81.19264680818705,
+      "horizon_h": 6,
+      "mae": 11.617941870137807,
+      "rmse": 23.40486298853844,
+      "n": 45
+    },
+    {
+      "horizon_h": 12,
+      "mae": 28.156295611605948,
+      "rmse": 55.1643182922675,
+      "n": 45
+    },
+    {
+      "horizon_h": 24,
+      "mae": 46.78310610545726,
+      "rmse": 79.25371194446993,
       "n": 46
     },
     {
+      "horizon_h": 48,
+      "mae": 57.93033577789492,
+      "rmse": 80.47675308307704,
+      "n": 47
+    },
+    {
       "horizon_h": 72,
-      "mae": 51.218913206161915,
-      "rmse": 75.62568295015761,
-      "n": 48
+      "mae": 50.75268958456763,
+      "rmse": 74.95968843254738,
+      "n": 49
     }
   ],
   "error_baseline": [
@@ -173,7 +173,7 @@
     {
       "horizon_h": 48,
       "mae": 25.690550859674502,
-      "rmse": 34.38838266725453,
+      "rmse": 34.388382667254525,
       "n": 901
     },
     {
@@ -195,11 +195,11 @@
     "Feature PSI drift: temperature_2m_fh12=7.761 (>0.25)",
     "Feature PSI drift: temperature_2m_fh24=7.731 (>0.25)",
     "Feature PSI drift: temperature_2m_fh48=7.672 (>0.25)",
-    "Error drift at h=1.0: recent MAE 7.4 vs baseline 1.1",
-    "Error drift at h=6.0: recent MAE 11.8 vs baseline 5.9",
-    "Error drift at h=12.0: recent MAE 28.6 vs baseline 17.0",
-    "Error drift at h=24.0: recent MAE 47.0 vs baseline 17.5",
-    "Error drift at h=48.0: recent MAE 58.5 vs baseline 25.7",
-    "Error drift at h=72.0: recent MAE 51.2 vs baseline 32.6"
+    "Error drift at h=1.0: recent MAE 7.3 vs baseline 1.1",
+    "Error drift at h=6.0: recent MAE 11.6 vs baseline 5.9",
+    "Error drift at h=12.0: recent MAE 28.2 vs baseline 17.0",
+    "Error drift at h=24.0: recent MAE 46.8 vs baseline 17.5",
+    "Error drift at h=48.0: recent MAE 57.9 vs baseline 25.7",
+    "Error drift at h=72.0: recent MAE 50.8 vs baseline 32.6"
   ]
 }
