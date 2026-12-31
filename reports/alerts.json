@@ -1,25 +1,25 @@
 {
-  "issued_at": "2026-12-31T17:58:53.981355+00:00",
-  "count": 5,
+  "issued_at": "2026-12-31T23:36:02.920537+00:00",
+  "count": 6,
   "alerts": [
     {
-      "issued_at": "2026-12-31T17:58:53.980597+00:00",
+      "issued_at": "2026-12-31T23:36:02.919548+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 169.63581963264159,
+      "aqi": 169.22490118605344,
       "timestamp": "2026-12-31T00:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 170 (Unhealthy) at 2026-12-31 00:00Z.",
+      "message": "AQI in Delhi predicted to reach 169 (Unhealthy) at 2026-12-31 00:00Z.",
       "extra": {
         "horizon_h": 1
       }
     },
     {
-      "issued_at": "2026-12-31T17:58:53.980597+00:00",
+      "issued_at": "2026-12-31T23:36:02.919548+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 165.02156484049647,
+      "aqi": 165.41036561610605,
       "timestamp": "2026-12-31T05:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
@@ -29,40 +29,53 @@
       }
     },
     {
-      "issued_at": "2026-12-31T17:58:53.980597+00:00",
+      "issued_at": "2026-12-31T23:36:02.919548+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 159.4668433958278,
+      "aqi": 159.54664359897734,
       "timestamp": "2026-12-31T11:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 159 (Unhealthy) at 2026-12-31 11:00Z.",
+      "message": "AQI in Delhi predicted to reach 160 (Unhealthy) at 2026-12-31 11:00Z.",
       "extra": {
         "horizon_h": 12
       }
     },
     {
-      "issued_at": "2026-12-31T17:58:53.980597+00:00",
+      "issued_at": "2026-12-31T23:36:02.919548+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 173.7358264010442,
+      "aqi": 151.16516679907735,
+      "timestamp": "2026-12-31T23:00:00+00:00",
+      "category": "Unhealthy",
+      "color": "#FF0000",
+      "message": "AQI in Delhi predicted to reach 151 (Unhealthy) at 2026-12-31 23:00Z.",
+      "extra": {
+        "horizon_h": 24
+      }
+    },
+    {
+      "issued_at": "2026-12-31T23:36:02.919548+00:00",
+      "city": "Delhi",
+      "level": "unhealthy",
+      "aqi": 175.2959626035193,
       "timestamp": "2027-01-01T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 174 (Unhealthy) at 2027-01-01 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 175 (Unhealthy) at 2027-01-01 23:00Z.",
       "extra": {
         "horizon_h": 48
       }
     },
     {
-      "issued_at": "2026-12-31T17:58:53.980597+00:00",
+      "issued_at": "2026-12-31T23:36:02.919548+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 182.88142709893987,
+      "aqi": 186.7581237187115,
       "timestamp": "2027-01-02T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 183 (Unhealthy) at 2027-01-02 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 187 (Unhealthy) at 2027-01-02 23:00Z.",
       "extra": {
         "horizon_h": 72
       }
