@@ -1,81 +1,81 @@
 {
-  "issued_at": "2026-12-31T23:36:02.920537+00:00",
+  "issued_at": "2027-01-01T06:45:40.012232+00:00",
   "count": 6,
   "alerts": [
     {
-      "issued_at": "2026-12-31T23:36:02.919548+00:00",
+      "issued_at": "2027-01-01T06:45:40.011637+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 169.22490118605344,
-      "timestamp": "2026-12-31T00:00:00+00:00",
+      "aqi": 170.3424796031902,
+      "timestamp": "2027-01-01T00:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 169 (Unhealthy) at 2026-12-31 00:00Z.",
+      "message": "AQI in Delhi predicted to reach 170 (Unhealthy) at 2027-01-01 00:00Z.",
       "extra": {
         "horizon_h": 1
       }
     },
     {
-      "issued_at": "2026-12-31T23:36:02.919548+00:00",
+      "issued_at": "2027-01-01T06:45:40.011637+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 165.41036561610605,
-      "timestamp": "2026-12-31T05:00:00+00:00",
+      "aqi": 166.95433726219508,
+      "timestamp": "2027-01-01T05:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 165 (Unhealthy) at 2026-12-31 05:00Z.",
+      "message": "AQI in Delhi predicted to reach 167 (Unhealthy) at 2027-01-01 05:00Z.",
       "extra": {
         "horizon_h": 6
       }
     },
     {
-      "issued_at": "2026-12-31T23:36:02.919548+00:00",
+      "issued_at": "2027-01-01T06:45:40.011637+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 159.54664359897734,
-      "timestamp": "2026-12-31T11:00:00+00:00",
+      "aqi": 163.61662638891315,
+      "timestamp": "2027-01-01T11:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 160 (Unhealthy) at 2026-12-31 11:00Z.",
+      "message": "AQI in Delhi predicted to reach 164 (Unhealthy) at 2027-01-01 11:00Z.",
       "extra": {
         "horizon_h": 12
       }
     },
     {
-      "issued_at": "2026-12-31T23:36:02.919548+00:00",
+      "issued_at": "2027-01-01T06:45:40.011637+00:00",
       "city": "Delhi",
       "level": "unhealthy",
-      "aqi": 151.16516679907735,
-      "timestamp": "2026-12-31T23:00:00+00:00",
+      "aqi": 181.18312924975646,
+      "timestamp": "2027-01-01T23:00:00+00:00",
       "category": "Unhealthy",
       "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 151 (Unhealthy) at 2026-12-31 23:00Z.",
+      "message": "AQI in Delhi predicted to reach 181 (Unhealthy) at 2027-01-01 23:00Z.",
       "extra": {
         "horizon_h": 24
       }
     },
     {
-      "issued_at": "2026-12-31T23:36:02.919548+00:00",
+      "issued_at": "2027-01-01T06:45:40.011637+00:00",
       "city": "Delhi",
-      "level": "unhealthy",
-      "aqi": 175.2959626035193,
-      "timestamp": "2027-01-01T23:00:00+00:00",
-      "category": "Unhealthy",
-      "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 175 (Unhealthy) at 2027-01-01 23:00Z.",
+      "level": "very_unhealthy",
+      "aqi": 206.7870375539739,
+      "timestamp": "2027-01-02T23:00:00+00:00",
+      "category": "Very Unhealthy",
+      "color": "#8F3F97",
+      "message": "AQI in Delhi predicted to reach 207 (Very Unhealthy) at 2027-01-02 23:00Z.",
       "extra": {
         "horizon_h": 48
       }
     },
     {
-      "issued_at": "2026-12-31T23:36:02.919548+00:00",
+      "issued_at": "2027-01-01T06:45:40.011637+00:00",
       "city": "Delhi",
-      "level": "unhealthy",
-      "aqi": 186.7581237187115,
-      "timestamp": "2027-01-02T23:00:00+00:00",
-      "category": "Unhealthy",
-      "color": "#FF0000",
-      "message": "AQI in Delhi predicted to reach 187 (Unhealthy) at 2027-01-02 23:00Z.",
+      "level": "very_unhealthy",
+      "aqi": 217.7247503006761,
+      "timestamp": "2027-01-03T23:00:00+00:00",
+      "category": "Very Unhealthy",
+      "color": "#8F3F97",
+      "message": "AQI in Delhi predicted to reach 218 (Very Unhealthy) at 2027-01-03 23:00Z.",
       "extra": {
         "horizon_h": 72
       }
